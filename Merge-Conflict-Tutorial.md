@@ -74,12 +74,12 @@ Fast-forward
 
 <pre>
 <b>$ vim MergeConflictExample.txt</b>
-<b>$ git status -s<b>
+<b>$ git status -s</b>
  M MergeConflictExample.txt
 <b>$ git add MergeConflictExample.txt</b>
 <b>$git status -s</b>
 M  MergeConflictExample.txt
-Goosey:MergeConflict Goosey$ git commit
+<b>$ git commit</b>
 [branch_two 3903606] Resolving Merge Conflict
  1 file changed, 1 insertion(+)
 </pre>
