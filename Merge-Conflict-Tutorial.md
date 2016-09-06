@@ -1,6 +1,4 @@
-# Welcome to the Merge Conflict Tutorial Wiki.
-
-This tutorial explains what Merge Conflict is and how to resolve it. 
+## This tutorial explains what Merge Conflict is and how to resolve it. 
 
 * What is Merge Conflict?
 * When and Why does a Merge Conflict occur?
