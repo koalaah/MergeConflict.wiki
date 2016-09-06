@@ -65,6 +65,18 @@ index f869ae3,3693b34..0000000
 </pre>
 
 <pre>
+<b>$ vim MergeConflictExample.txt</b>
+<b>$ git status -s</b>
+ M MergeConflictExample.txt
+<b>$ git add MergeConflictExample.txt</b>
+<b>$ git status -s</b>
+M  MergeConflictExample.txt
+<b>$ git commit</b>
+[branch_two 3903606] Resolving Merge Conflict
+ 1 file changed, 1 insertion(+)
+</pre>
+
+<pre>
 <b>$ git merge branch_one</b>
 Updating 3903606..6f25477
 Fast-forward
@@ -72,14 +84,3 @@ Fast-forward
  1 file changed, 1 insertion(+), 1 deletion(-)
 </pre>
 
-<pre>
-<b>$ vim MergeConflictExample.txt</b>
-<b>$ git status -s</b>
- M MergeConflictExample.txt
-<b>$ git add MergeConflictExample.txt</b>
-<b>$git status -s</b>
-M  MergeConflictExample.txt
-<b>$ git commit</b>
-[branch_two 3903606] Resolving Merge Conflict
- 1 file changed, 1 insertion(+)
-</pre>
