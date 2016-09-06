@@ -1,13 +1,23 @@
 ## This tutorial explains what Merge Conflict is and how to resolve it. 
 
 Before we talk about Merge Conflict, we need to know what Merge is. 
+
 What is **Merging** and when do I do it?
+
 >**Merging** is integrating changes from one branch to another. After you have made changes to your isolated branch, you merge to incorporate into the main branch (typically Master). You are combining changes from other branches and the changes you have made on your branch. The result of the merge is a new commit that is placed on your current branch.
 
 ## What is Merge Conflict?
 ## When and Why does a Merge Conflict occur?
+* If two different branches made changes to the same part of a file, a “conflict” occurs because Git does not know which version to choose. Git does not let you merge until you resolve the merge conflict.
+
+* When this happens you have to choose the version (which of the changes) to use first then try to merge again. Merge conflict does not happen as long as the changes from two branches are in different location of the same file.
+
 ## How do we resolve Merge Conflict?
 ## Useful stuff when merging
+
+### Example of Merge Conflict and Resolving Merge Conflict
+
+This is a simple example of merging, we will start by changing the same line on a same file called `MergeConflictExample.txt`. We will go through it step by step.
 
 <pre>
 <b>$ git checkout branch_one</b>
@@ -17,6 +27,7 @@ Switched to branch 'branch_one'
 [branch_one 8c7c79f] Line6 changed from branch_one
  1 file changed, 2 insertions(+)
 </pre>
+I added a sentence on Line 6 in `MergeConflictExample.txt` and committed the change on **branch_one**.
 
 <pre>
 <b>$ git checkout branch_two</b>
