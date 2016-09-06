@@ -27,7 +27,7 @@ Switched to branch 'branch_one'
 [branch_one 8c7c79f] Line6 changed from branch_one
  1 file changed, 2 insertions(+)
 </pre>
-I added a sentence on Line 6 in `MergeConflictExample.txt` and committed the change on **branch_one**.
+A sentence was added on Line 6 in `MergeConflictExample.txt` and committed the change on **branch_one**.
 
 <pre>
 <b>$ git checkout branch_two</b>
@@ -44,6 +44,8 @@ Auto-merging MergeConflictExample.txt
 CONFLICT (content): Merge conflict in MergeConflictExample.txt
 Automatic merge failed; fix conflicts and then commit the result.
 </pre>
+
+
 
 <pre>
 <b>$ cat MergeConflictExample.txt</b>
