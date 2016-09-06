@@ -1,6 +1,85 @@
 ## This tutorial explains what Merge Conflict is and how to resolve it. 
 
-* What is Merge Conflict?
-* When and Why does a Merge Conflict occur?
-* How do we resolve Merge Conflict?
-* Useful stuff when merging
+Before we talk about Merge Conflict, we need to know what Merge is. 
+What is **Merging** and when do I do it?
+>**Merging** is integrating changes from one branch to another. After you have made changes to your isolated branch, you merge to incorporate into the main branch (typically Master). You are combining changes from other branches and the changes you have made on your branch. The result of the merge is a new commit that is placed on your current branch.
+
+## What is Merge Conflict?
+## When and Why does a Merge Conflict occur?
+## How do we resolve Merge Conflict?
+## Useful stuff when merging
+
+<pre>
+<b>$ git checkout branch_one</b>
+Switched to branch 'branch_one'
+<b>$ vim MergeConflictExample.txt</b>
+<b>$ git commit -am 'Line6 changed from branch_one'</b>
+[branch_one 8c7c79f] Line6 changed from branch_one
+ 1 file changed, 2 insertions(+)
+</pre>
+
+<pre>
+<b>$ git checkout branch_two</b>
+Switched to branch 'branch_two'
+<b>$ vim MergeConflictExample.txt</b>
+<b>$ git commit -am 'Line6 changed from branch_two'</b>
+[branch_two 7114ac0] Line6 changed from branch_two
+ 1 file changed, 2 insertions(+)
+</pre>
+
+<pre>
+<b>$ git merge branch_one</b>
+Auto-merging MergeConflictExample.txt
+CONFLICT (content): Merge conflict in MergeConflictExample.txt
+Automatic merge failed; fix conflicts and then commit the result.
+</pre>
+
+<pre>
+<b>$ cat MergeConflictExample.txt</b>
+# This is a simple example of Merge Conflict.
+# It shows the merge conflict between branches "branch_one" and "branch_two".
+
+# Both branches will make changes to Line 6 on the same file (MergeConflictExample.txt) which is the file you are currently looking at.
+
+<<<<<<< HEAD
+This was written from "branch_two"
+=======
+This was written from "branch_one"
+>>>>>>> branch_one
+</pre>
+
+<pre>
+<b>$ git diff</b>
+diff --cc MergeConflictExample.txt
+index f869ae3,3693b34..0000000
+--- a/MergeConflictExample.txt
++++ b/MergeConflictExample.txt
+@@@ -3,4 -3,4 +3,8 @@@
+  
+  # Both branches will make changes to Line 6 on the same file (MergeConflictExample.txt) which is the file you are currently looking at.
+  
+++<<<<<<< HEAD
+ +This was written from "branch_two"
+++=======
++ This was written from "branch_one"
+</pre>
+
+<pre>
+<b>$ git merge branch_one</b>
+Updating 3903606..6f25477
+Fast-forward
+ MergeConflictExample.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+</pre>
+
+<pre>
+<b>$ vim MergeConflictExample.txt</b>
+<b>$ git status -s<b>
+ M MergeConflictExample.txt
+<b>$ git add MergeConflictExample.txt</b>
+<b>$git status -s</b>
+M  MergeConflictExample.txt
+Goosey:MergeConflict Goosey$ git commit
+[branch_two 3903606] Resolving Merge Conflict
+ 1 file changed, 1 insertion(+)
+</pre>
