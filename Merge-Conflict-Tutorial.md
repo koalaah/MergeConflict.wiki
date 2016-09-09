@@ -1,5 +1,4 @@
-## This tutorial explains what Merge Conflict is and how to resolve it. 
-
+# This tutorial explains what Merge Conflict is and how to resolve it. 
 Before we talk about Merge Conflict, we need to know what Merge is. 
 
 * What is **Merging** and when do I do it?
@@ -29,6 +28,8 @@ Switched to branch 'branch_one'
 </pre>
 >On **"branch_one"** - A sentence was added on Line 6 in `MergeConflictExample.txt` and committed the change.
 
+***
+
 <pre>
 <b>$ git checkout branch_two</b>
 Switched to branch 'branch_two'
@@ -39,6 +40,8 @@ Switched to branch 'branch_two'
 </pre>
 >On **"branch_two"** - A sentence was added on Line 6 in `MergeConflictExample.txt` and committed the change.
 
+***
+
 <pre>
 <b>$ git merge branch_one</b>
 Auto-merging MergeConflictExample.txt
@@ -46,6 +49,8 @@ CONFLICT (content): Merge conflict in MergeConflictExample.txt
 Automatic merge failed; fix conflicts and then commit the result.
 </pre>
 >Attempted to merge **"branch_one"** into **"branch_two"** using `git merge` but failed - **Merge Conflict** occurred.
+
+***
 
 <pre>
 <b>$ cat MergeConflictExample.txt</b>
