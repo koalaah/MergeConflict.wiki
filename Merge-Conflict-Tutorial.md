@@ -74,7 +74,7 @@ This was written from "branch_two"
 This was written from "branch_one"
 >>>>>>> branch_one
 </pre>
->Opened the file `MergeConflictExample.txt` in terminal to see where the conflict happened.
+>Opened the file `MergeConflictExample.txt` to see where the conflict happened.
 
 ***
 
@@ -89,7 +89,7 @@ M  MergeConflictExample.txt
 [branch_two 3903606] Resolving Merge Conflict
  1 file changed, 1 insertion(+)
 </pre>
->
+>Edited the line on `MergeConflictExample.txt` on branch_two then committed
 
 ***
 
@@ -100,3 +100,4 @@ Fast-forward
  MergeConflictExample.txt | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 </pre>
+>Merged again - No Conflict!
