@@ -22,7 +22,6 @@ Before we talk about Merge Conflict, we need to know what Merge is.
 
 ## What should not be done
 * If there are other people working on other branches, you should not edit/add/delete the file that you have conflict on before you discuss with the person who's working on the other branch first. 
-* 
 
 ## Example of Merge Conflict and Resolving Merge Conflict
 _This is a simple example of merging, we will start by changing the same line on a same file called `MergeConflictExample.txt`. We will go through it step by step._
