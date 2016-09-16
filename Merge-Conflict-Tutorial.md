@@ -74,6 +74,12 @@ This was written from "branch_one"
 >>>>>>> branch_one
 </pre>
 >Opened the file `MergeConflictExample.txt` to see where the conflict happened.
+>
+> "<<<<<<<" means the first line where the merge conflict started.
+>
+> "=======" is for a breakline. It divides the changes so you can see the difference.
+>
+> ">>>>>>>" means the end of the line of the merge conflict.
 
 ***
 
