@@ -6,16 +6,25 @@ Before we talk about Merge Conflict, we need to know what Merge is.
     **Merging** is integrating changes from one branch to another. After you have made changes to your isolated branch, you merge to incorporate into the main branch (typically Master). You are combining changes from other branches and the changes you have made on your branch. The result of the merge is a new commit that is placed on your current branch.
 
 ## What is Merge Conflict?
-## When and Why does a Merge Conflict occur?
-* If two different branches made changes to the same part of a file, a “conflict” occurs because Git does not know which version to choose. Git does not let you merge until you resolve the merge conflict.
+* When you want to merge a certain branch into your working branch, Git looks at the difference between commits on your branch and the commits on the other branch. If t
+## How can a Merge Conflict occur?
+* If two people made changes to the same part of a file on different branches and committed then tried to merge, a “conflict” occurs because Git does not know which version to choose. Git does not let you merge until you resolve the merge conflict.
 
 * When this happens you have to choose the version (which of the changes) to use first then try to merge again. Merge conflict does not happen as long as the changes from two branches are in different location of the same file.
 
 ## How do we resolve Merge Conflict?
+1. Understand and see what happened
+2. Execute `git status` command to find out what happened. Git will tell you what _Unmerged Paths_ you have
+3. 
+ * **[If two people changed the same line on the same file]** - Open the file and edit (decision should be made after discussing between two people.)
+ * **[If someone deleted the file you want to merge]** - Either add the file again or delete the file then merge 
 
 
-### Example of Merge Conflict and Resolving Merge Conflict
 
+## What should not be done
+
+
+## Example of Merge Conflict and Resolving Merge Conflict
 _This is a simple example of merging, we will start by changing the same line on a same file called `MergeConflictExample.txt`. We will go through it step by step._
 
 <pre>
@@ -101,5 +110,3 @@ Fast-forward
  MergeConflictExample.txt | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 </pre>
-
-## Useful stuff when merging
