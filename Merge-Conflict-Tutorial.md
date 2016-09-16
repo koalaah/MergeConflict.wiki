@@ -17,7 +17,8 @@ Before we talk about Merge Conflict, we need to know what Merge is.
 2. Execute `git status` command to find out what happened. Git will tell you what _Unmerged Paths_ you have
 3. 
  * **[If two people changed the same line on the same file]** - Open the file and edit (decision should be made after discussing between two people.)
- * **[If someone deleted the file you want to merge]** - Either add the file again or delete the file then merge 
+ * **[If someone deleted the file you want to merge]** - Either add the file again or delete the file 
+4. commit 
 
 ## What should not be done
 * If there are other people working on other branches, you should not edit/add/delete the file that you have conflict on before you discuss with the person who's working on the other branch first. 
