@@ -7,6 +7,7 @@ Before we talk about Merge Conflict, we need to know what Merge is.
 
 ## What is Merge Conflict?
 * When you want to merge a certain branch into your working branch, Git looks at the difference between commits on your branch and the commits on the other branch. If t
+
 ## How can a Merge Conflict occur?
 * If two people made changes to the same part of a file on different branches and committed then tried to merge, a “conflict” occurs because Git does not know which version to choose. Git does not let you merge until you resolve the merge conflict.
 
