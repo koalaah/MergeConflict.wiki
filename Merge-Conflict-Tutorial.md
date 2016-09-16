@@ -6,12 +6,11 @@ Before we talk about Merge Conflict, we need to know what Merge is.
     **Merging** is integrating changes from one branch to another. After you have made changes to your isolated branch, you merge to incorporate into the main branch (typically Master). You are combining changes from other branches and the changes you have made on your branch. The result of the merge is a new commit that is placed on your current branch.
 
 ## What is Merge Conflict?
-* When you want to merge a certain branch into your working branch, Git looks at the difference between commits on your branch and the commits on the other branch. If t
+* When you want to merge a certain branch into your working branch, Git looks at the difference between commits on your branch and the commits on the other branch. If the changes on both branches are not same, git doesn't know which version to choose.
+* When this happens you have to choose the version (which of the changes) to use first then try to merge again. Merge conflict does not happen as long as the changes from two branches are in different location of the same file.
 
 ## How can a Merge Conflict occur?
 * If two people made changes to the same part of a file on different branches and committed then tried to merge, a “conflict” occurs because Git does not know which version to choose. Git does not let you merge until you resolve the merge conflict.
-
-* When this happens you have to choose the version (which of the changes) to use first then try to merge again. Merge conflict does not happen as long as the changes from two branches are in different location of the same file.
 
 ## How do we resolve Merge Conflict?
 1. Understand and see what happened
@@ -20,10 +19,9 @@ Before we talk about Merge Conflict, we need to know what Merge is.
  * **[If two people changed the same line on the same file]** - Open the file and edit (decision should be made after discussing between two people.)
  * **[If someone deleted the file you want to merge]** - Either add the file again or delete the file then merge 
 
-
-
 ## What should not be done
-
+* If there are other people working on other branches, you should not edit/add/delete the file that you have conflict on before you discuss with the person who's working on the other branch first. 
+* 
 
 ## Example of Merge Conflict and Resolving Merge Conflict
 _This is a simple example of merging, we will start by changing the same line on a same file called `MergeConflictExample.txt`. We will go through it step by step._
@@ -75,22 +73,9 @@ This was written from "branch_two"
 This was written from "branch_one"
 >>>>>>> branch_one
 </pre>
+>Opened the file `MergeConflictExample.txt` in terminal to see where the conflict happened.
 
-<pre>
-<b>$ git diff</b>
-diff --cc MergeConflictExample.txt
-index f869ae3,3693b34..0000000
---- a/MergeConflictExample.txt
-+++ b/MergeConflictExample.txt
-@@@ -3,4 -3,4 +3,8 @@@
-  
-  # Both branches will make changes to Line 6 on the same file (MergeConflictExample.txt) which is the file you are currently looking at.
-  
-++<<<<<<< HEAD
- +This was written from "branch_two"
-++=======
-+ This was written from "branch_one"
-</pre>
+***
 
 <pre>
 <b>$ vim MergeConflictExample.txt</b>
@@ -103,6 +88,9 @@ M  MergeConflictExample.txt
 [branch_two 3903606] Resolving Merge Conflict
  1 file changed, 1 insertion(+)
 </pre>
+>
+
+***
 
 <pre>
 <b>$ git merge branch_one</b>
